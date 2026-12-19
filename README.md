@@ -8,8 +8,11 @@ A ROS 2 framework for teleoperating a robot arm, recording demonstrations and de
 (VLA) models. The framework is designed to be reusable across ROS 2 driven robot arms: all it needs is a **robot profile** describing the robot and, depending on the robot, a small amount of adapter code.
 
 ROS2VLA was developed during the work for the MSc thesis *Fine-Tuning a Vision-Language-Action Model on an
-Unseen Embodiment* (University of Genoa, 2026), where it was used to collect the datasets and evaluate a
-fine-tuned π0.5 policy on a Kinova Gen3.
+Unseen Embodiment* (University of Genoa, 2026), where it was used to collect a dataset
+([v1](https://huggingface.co/datasets/FilippoGorini/vla_kinova_gen3_clutter_pick_place), later edited into
+[v2](https://huggingface.co/datasets/FilippoGorini/vla_kinova_gen3_clutter_pick_place_v2)) and to evaluate two
+fine-tuned π0.5 policies ([v1](https://huggingface.co/FilippoGorini/pi05_kinova_clutter_rtc),
+[v2](https://huggingface.co/FilippoGorini/pi05_kinova_clutter_rtc_v2)) on a Kinova Gen3.
 
 > [!NOTE]
 > The code will be published in this repository by **January 31, 2027**.
